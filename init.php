@@ -1,7 +1,5 @@
 <?php
 class HighlightJS extends Plugin {
-	private $host;
-
 	function about() {
 		return array(null,
 			"Hightlights code blocks in articles using HighlightJS",
@@ -9,7 +7,7 @@ class HighlightJS extends Plugin {
 	}
 
 	function init($host) {
-		$this->host = $host;
+
 	}
 
 	function get_css() {
